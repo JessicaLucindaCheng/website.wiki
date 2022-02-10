@@ -1,3 +1,15 @@
+# About the team
+
+- 
+- This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers go through the same process, which includes:
+  - Completing a pre-work developer checklist issue
+  - Progressing through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
+  - Reviewing at least __(some number)___ pull requests
+  - Working on one issue at a time and waiting until your pull request is merged before working on another issue
+  - Attend at least one of the following meetings: 
+    - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
+    - All team meeting (UX, Development, Product), Sunday 10am PST  
+
 # Getting Started
 
 1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
