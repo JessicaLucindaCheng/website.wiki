@@ -1,4 +1,4 @@
-# About the team
+# Information to Know Before Joining the Team
 
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 - This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers go through the same process, which includes:
@@ -24,11 +24,11 @@
 
 6. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), which contains reusable components that might be necessary when you are implementing a feature on the website.
 
+6. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
+
 7. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
-8. Review the [Project Terminology](Project-Terminology).
-
-9. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
+8. Review the [Project Terminology](Project-Terminology). <---- I feel like this should go earlier but I'm not sure where. Or maybe under Development Resources?
 
 # Development Resources
 - Notes on [security updates](Github-security-updates.md)
