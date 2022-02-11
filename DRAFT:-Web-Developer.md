@@ -4,7 +4,7 @@
 - This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers go through the same process, which includes:
   - Completing a pre-work developer checklist issue
   - Progressing through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
-  - Reviewing at least ____(some number)_____ pull requests
+  - Reviewing at least 10 pull requests
   - Working on one issue at a time and waiting until your pull request is merged before working on another issue
   - Attend at least one of the following meetings: 
     - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
@@ -35,4 +35,4 @@
 - https://github.com/hackforla/website/wiki/How-to-create-issues
 - https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
 - https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
-- Notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates) <--- not sure if this is helpful beyond tech leads
+- Notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates) <--- not sure if this should be in the Getting Started section or here
