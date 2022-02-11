@@ -28,7 +28,11 @@
 
 7. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
-8. Review the [Project Terminology](Project-Terminology). <---- I feel like this should go earlier but I'm not sure where. Or maybe under Development Resources?
+8. Review the [Project Terminology](Project-Terminology).
 
-# Development Resources
-- Notes on [security updates](Github-security-updates.md)
+# Other Helpful Resources
+- https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
+- https://github.com/hackforla/website/wiki/How-to-create-issues
+- https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
+- https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
+- Notes on [security updates](Github-security-updates.md) <--- not sure if this is helpful beyond tech leads
