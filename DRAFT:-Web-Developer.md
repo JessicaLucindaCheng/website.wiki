@@ -35,4 +35,4 @@
 - https://github.com/hackforla/website/wiki/How-to-create-issues
 - https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
 - https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
-- Notes on [security updates](Github-security-updates.md) <--- not sure if this is helpful beyond tech leads
+- Notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates) <--- not sure if this is helpful beyond tech leads
