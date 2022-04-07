@@ -32,7 +32,7 @@
 
 
 
-
+---------------------------------------------------------------------------------------------------> Everything below here was added as links to the Resources section
 4. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project board.  
 
 4. Read [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
