@@ -5,11 +5,14 @@
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 
 **Once you join our team, we expect all developers to do the following:**
-- Require a time commitment of at least 6 hours per week.
+- Require a time commitment of at least 6 hours per week, excluding vacations and weeks off.
+  - Also, please let the tech leadership team know (through a Slack message in the hfla-site channel as well as an @ mention in a comment of the issue that you would be working on) if you are planning to take a week off or a longer vacation.
 - Attend at least one of the following meetings each week:
   - All team weekly meeting (UX/UR, Development, Product), Sundays 10am-12 noon Pacific Time
   - Developer (front-end/back-end) weekly team meeting, Tuesdays 7-8 pm Pacific Time
   - (Optional) Developer Office Hours meeting, Thursdays 7-8pm Pacific Time
+
+  In case, you are unable in any given week, you should reach out to the tech leadership team. Exceptions to this requirement may be provided on a case-by-case basis.
 - Complete a pre-work developer checklist issue, which we will guide you through.
 - Review pull requests, which we will teach you how to do.
 - Work on one issue at a time and wait until your pull request is merged before working on another issue.
